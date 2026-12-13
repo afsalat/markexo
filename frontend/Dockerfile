@@ -22,6 +22,7 @@ ENV HOSTNAME="0.0.0.0"
 
 # Copy standalone output
 COPY --from=builder /app/.next/standalone ./
+COPY --from=builder /app/node_modules/@img ./node_modules/@img
 COPY --from=builder /app/.next/static ./.next/static
 COPY --from=builder /app/public ./public
 
